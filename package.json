@@ -1,0 +1,22 @@
+{
+  "name": "rate-limiter-mini-projeto",
+  "version": "1.0.0",
+  "description": "Token Bucket + Sliding Window Log do zero, com Lua atômico no Redis. Mini-projeto do Módulo 17.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/*.test.js",
+    "loadtest": "k6 run loadtest/burst.k6.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "ioredis": "^5.4.1",
+    "pino": "^9.3.2",
+    "pino-pretty": "^11.2.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
